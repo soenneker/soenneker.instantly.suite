@@ -48,8 +48,8 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.Instantly.Accounts" Version="11.0.2627" />
         <PackageReference Include="Soenneker.Instantly.Analytics" Version="11.0.1825" />
-        <PackageReference Include="Soenneker.Instantly.Dfy" Version="11.0.266" />
-        <PackageReference Include="Soenneker.Instantly.Leads" Version="11.0.3341" />
+        <PackageReference Include="Soenneker.Instantly.Dfy" Version="11.0.267" />
+        <PackageReference Include="Soenneker.Instantly.Leads" Version="11.0.3342" />
         <PackageReference Include="Soenneker.Instantly.Unibox" Version="11.0.2909" />
         <PackageReference Include="Soenneker.Instantly.Verification" Version="11.0.1962" />
     </ItemGroup>
