@@ -50,7 +50,7 @@
         <PackageReference Include="Soenneker.Instantly.Analytics" Version="11.0.1826" />
         <PackageReference Include="Soenneker.Instantly.Dfy" Version="11.0.268" />
         <PackageReference Include="Soenneker.Instantly.Leads" Version="11.0.3343" />
-        <PackageReference Include="Soenneker.Instantly.Unibox" Version="11.0.2910" />
+        <PackageReference Include="Soenneker.Instantly.Unibox" Version="11.0.2911" />
         <PackageReference Include="Soenneker.Instantly.Verification" Version="11.0.1963" />
     </ItemGroup>
 </Project>
